@@ -64,5 +64,116 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-LaminarForge API is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://laminarforge.dev
+LaminarForge provides a unified API marketplace offering over 175 production‑ready utility APIs across categories such as format conversion, validation, security, and web intelligence. Developers can access all services with a single API key under a pay‑per‑request pricing model. The platform aims to simplify integration by consolidating diverse functionalities into one endpoint, supporting rapid development and scaling.
+
+**Areas:** API Marketplace · Utilities · Developer Tools · Integration · Cloud Services
+
+## LaminarForge API on APIs.io
+
+Everything profiled for LaminarForge API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/laminarforge-dev/](https://apis.io/providers/laminarforge-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [LaminarForge API Format Utils API](https://apis.io/apis/laminarforge-dev/laminarforge-dev-format-utils-api/) — lf-format-utils — JSON/CSV/XML/YAML converters, case, slug, base64, date, color, roman, cron
+- [LaminarForge API Platform API](https://apis.io/apis/laminarforge-dev/laminarforge-dev-platform-api/) — Shared platform endpoints — health, keys, usage, billing (available on both workers)
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Laminarforge Dev Webhooks](https://apis.io/asyncapis/laminarforge-dev/laminarforge-dev-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Laminarforge Dev Agentic Access](https://apis.io/agentic-access/laminarforge-dev/laminarforge-dev-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [LaminarForge API API Rules](https://apis.io/rules/laminarforge-dev/laminarforge-dev-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Laminarforge Dev Authentication](https://apis.io/security/laminarforge-dev/laminarforge-dev-authentication/)
+- [Laminarforge Dev Domain Security](https://apis.io/security/laminarforge-dev/laminarforge-dev-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://laminarforge.dev)
+- [Documentation](https://laminarforge.dev/v1/openapi.json)
+- [Getting started](https://lf-format-utils.laminarforge.dev/v1/register)
+- [API reference](https://laminarforge.dev/docs)
+- [Pricing](https://laminarforge.dev/pricing)
+- [Sign up](https://laminarforge.dev/signup)
+- [Support](https://laminarforge.dev/support)
+- [Blog](https://laminarforge.dev/blog)
+- [Terms of service](https://laminarforge.dev/terms)
+- [Privacy policy](https://laminarforge.dev/privacy)
+- [GitHub](https://github.com/laminarforge)
+
+## API Evangelist rating
+
+**Kin Score 50.1** — developing · rubric 0.27.0 · scored 2026-11-05
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 49.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 13.2 |
+| Developer ergonomics | 54.0 |
+| Access clarity | 44.7 |
+
+**Agent readiness 42.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 20.5** — Energy & Utilities
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/laminarforge-dev/](https://apis.io/providers/laminarforge-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for LaminarForge API: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/laminarforge-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
