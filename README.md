@@ -72,10 +72,19 @@ LaminarForge provides a unified API marketplace offering over 175 production‑r
 
 Everything profiled for LaminarForge API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/laminarforge-dev/](https://apis.io/providers/laminarforge-dev/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (11)
 
 - [LaminarForge API Format Utils API](https://apis.io/apis/laminarforge-dev/laminarforge-dev-format-utils-api/) — lf-format-utils — JSON/CSV/XML/YAML converters, case, slug, base64, date, color, roman, cron
 - [LaminarForge API Platform API](https://apis.io/apis/laminarforge-dev/laminarforge-dev-platform-api/) — Shared platform endpoints — health, keys, usage, billing (available on both workers)
+- [LaminarForge API Agent Tools API](https://apis.io/apis/laminarforge-dev/laminarforge-dev-agent-tools-api/) — lf-agent-tools — Web content extraction, link verification, schema generation, tool validation, structured parsing, geo utilities, safety checks
+- [LaminarForge API Business Utils API](https://apis.io/apis/laminarforge-dev/laminarforge-dev-business-utils-api/) — lf-business-utils — Country info, timezone, calendar, sales tax, VAT, loan, holiday, currency, salary
+- [LaminarForge API Image Utils API](https://apis.io/apis/laminarforge-dev/laminarforge-dev-image-utils-api/) — lf-image-utils — QR/barcode generation, EXIF, color analysis, image info, format detection, ASCII art, grayscale, compression
+- [LaminarForge API Pricing API](https://apis.io/apis/laminarforge-dev/laminarforge-dev-pricing-api/) — Per-call pricing for the x402 pay-per-call rail.
+- [LaminarForge API Security Utils API](https://apis.io/apis/laminarforge-dev/laminarforge-dev-security-utils-api/) — lf-security-utils — hash, HMAC, JWT, token gen, OTP, password, AES, RSA
+- [LaminarForge API Text Utils API](https://apis.io/apis/laminarforge-dev/laminarforge-dev-text-utils-api/) — lf-text-utils — word count, language detect, UUID, password, names, lorem ipsum
+- [LaminarForge API Validation Utils API](https://apis.io/apis/laminarforge-dev/laminarforge-dev-validation-utils-api/) — lf-validation-utils — email, phone, URL, UUID, BIN, IBAN, VAT validation
+- [LaminarForge API VPS Browser API](https://apis.io/apis/laminarforge-dev/laminarforge-dev-vps-browser-api/) — lf-vps-browser — Browser-based: screenshots, PDF from HTML, content extraction, LLM safety, cache keys, tool orchestration, knowledge base Q&A
+- [LaminarForge API Web Intel API](https://apis.io/apis/laminarforge-dev/laminarforge-dev-web-intel-api/) — lf-web-intel — WHOIS, DNS, SSL, geoip, HTTP headers, redirects, user-agent, URL tools
 
 ### Published properties
 
@@ -91,7 +100,19 @@ Event-driven and webhook contracts.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Laminarforge Dev Agentic Access](https://apis.io/agentic-access/laminarforge-dev/laminarforge-dev-agentic-access/)
+- [LaminarForge API Agentic Access](https://apis.io/agentic-access/laminarforge-dev/laminarforge-dev-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [X402PriceTable](https://apis.io/schemas/laminarforge-dev/laminarforge-dev-x402-price-table/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Laminarforge Dev Context](https://apis.io/jsonld/laminarforge-dev/laminarforge-dev-context/)
 
 #### Governance rules (1)
 
@@ -103,8 +124,8 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Laminarforge Dev Authentication](https://apis.io/security/laminarforge-dev/laminarforge-dev-authentication/)
-- [Laminarforge Dev Domain Security](https://apis.io/security/laminarforge-dev/laminarforge-dev-domain-security/)
+- [LaminarForge API Authentication](https://apis.io/security/laminarforge-dev/laminarforge-dev-authentication/)
+- [LaminarForge API Domain Security](https://apis.io/security/laminarforge-dev/laminarforge-dev-domain-security/)
 
 ## Where to find this API
 
@@ -124,31 +145,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.1** — developing · rubric 0.27.0 · scored 2026-11-05
+**Kin Score 46.2** — developing · rubric 0.27.0 · scored 2026-11-12
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 49.4 |
-| Contract governance | 79.1 |
+| Contract quality | 61.1 |
+| Contract governance | 22.0 |
 | Operational transparency | 13.2 |
 | Developer ergonomics | 54.0 |
 | Access clarity | 44.7 |
 
-**Agent readiness 42.1** — agent-ready (gated down from agent-native)
+**Agent readiness 31.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
-| OpenAPI Examples | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
+| Event Surface Described | yes |
 | Agent Skills | unknown |
 | Well Known Catalog | yes |
 | Consent Identity | — |
@@ -158,7 +179,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
+| Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
