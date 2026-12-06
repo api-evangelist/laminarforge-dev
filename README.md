@@ -1,4 +1,4 @@
-# LaminarForge API
+# LaminarForge
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ LaminarForge provides a unified API marketplace offering over 175 production‑r
 
 **Areas:** API Marketplace · Utilities · Developer Tools · Integration · Cloud Services
 
-## LaminarForge API on APIs.io
+## LaminarForge on APIs.io
 
-Everything profiled for LaminarForge API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/laminarforge-dev/](https://apis.io/providers/laminarforge-dev/)** — or go straight to one of the APIs or properties below.
+Everything profiled for LaminarForge is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/laminarforge-dev/](https://apis.io/providers/laminarforge-dev/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (11)
 
@@ -100,7 +100,7 @@ Event-driven and webhook contracts.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [LaminarForge API Agentic Access](https://apis.io/agentic-access/laminarforge-dev/laminarforge-dev-agentic-access/)
+- [LaminarForge Agentic Access](https://apis.io/agentic-access/laminarforge-dev/laminarforge-dev-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -118,14 +118,22 @@ Linked-data contexts for the provider's vocabulary.
 
 Spectral rulesets for the provider's contracts.
 
-- [LaminarForge API API Rules](https://apis.io/rules/laminarforge-dev/laminarforge-dev-rules/)
+- [LaminarForge API Rules](https://apis.io/rules/laminarforge-dev/laminarforge-dev-rules/)
 
-#### Security (2)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [LaminarForge API Authentication](https://apis.io/security/laminarforge-dev/laminarforge-dev-authentication/)
-- [LaminarForge API Domain Security](https://apis.io/security/laminarforge-dev/laminarforge-dev-domain-security/)
+- [LaminarForge Authentication](https://apis.io/security/laminarforge-dev/laminarforge-dev-authentication/)
+- [LaminarForge Domain Security](https://apis.io/security/laminarforge-dev/laminarforge-dev-domain-security/)
+- [LaminarForge Trust Center](https://apis.io/security/laminarforge-dev/laminarforge-dev-trust-center/)
+- [LaminarForge Vulnerability Disclosure](https://apis.io/security/laminarforge-dev/laminarforge-dev-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [LaminarForge Plans Pricing](https://apis.io/plans/laminarforge-dev/laminarforge-dev-plans-pricing/)
 
 ## Where to find this API
 
@@ -133,44 +141,49 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://laminarforge.dev)
 - [Documentation](https://laminarforge.dev/v1/openapi.json)
-- [Getting started](https://lf-format-utils.laminarforge.dev/v1/register)
-- [API reference](https://laminarforge.dev/docs)
+- [Getting started](https://laminarforge.dev/docs/quickstart)
+- [API reference](https://laminarforge.dev/docs/api-reference)
 - [Pricing](https://laminarforge.dev/pricing)
-- [Sign up](https://laminarforge.dev/signup)
+- [Sign up](https://laminarforge.dev/register)
 - [Support](https://laminarforge.dev/support)
+- [Changelog](https://laminarforge.dev/changelog)
 - [Blog](https://laminarforge.dev/blog)
+- [Security](https://laminarforge.dev/security)
+- [Compliance](https://laminarforge.dev/compliance)
+- [Trust centre](https://laminarforge.dev/trust)
 - [Terms of service](https://laminarforge.dev/terms)
 - [Privacy policy](https://laminarforge.dev/privacy)
 - [GitHub](https://github.com/laminarforge)
+- [Status](https://laminarforge.dev/status)
 
 ## API Evangelist rating
 
-**Kin Score 46.2** — developing · rubric 0.27.0 · scored 2026-11-12
+**Kin Score 73.6** — exemplar · rubric 0.27.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 61.1 |
+| Discoverability | 78.6 |
+| Contract quality | 62.9 |
 | Contract governance | 22.0 |
-| Operational transparency | 13.2 |
-| Developer ergonomics | 54.0 |
-| Access clarity | 44.7 |
+| Operational transparency | 68.4 |
+| Developer ergonomics | 94.6 |
+| Access clarity | 88.9 |
 
-**Agent readiness 31.3** — agent-ready
+**Agent readiness 33.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | documented (partial credit) |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | — |
 | Event Surface Described | yes |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
@@ -183,7 +196,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 20.5** — Energy & Utilities
+**Regulatory alignment 29.5** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/laminarforge-dev/](https://apis.io/providers/laminarforge-dev/).
 
@@ -191,7 +204,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for LaminarForge API: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for LaminarForge: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
